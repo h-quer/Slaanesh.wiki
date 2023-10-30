@@ -1,20 +1,18 @@
-# Slaanesh notes and documentation
-
-## General usage
+# General usage
 
 Should be mostly self-explanatory. Start by adding games, with or without playthroughs. Click games in the respective tables to open the game editor with additional information on the game, as well as the option to add/edit/remove 
 
-## The config file
+# The config file
 
 The sample config file has all possible options set. Just take a look there for the syntax. Except for the IGDB client id and secret, you can delete any entries/sections, Slaanesh will then go with its defaults (which happen to be the ones in the sample config file).
 
-### IGDB section
+## IGDB section
 
 IGDB client ID and secret are mandatory.
 
 In order to not hammer the API, a lock-out after an API update is set. Within that time, a game will not update from the API, even if you click the update button. Defaults to 1 hour.
 
-### Status and platform categories
+## Status and platform categories
 
 You can set custom platforms and status categories. The first entry in a section is used as default value when approriate (e.g. pre-filling selection boxes etc.).
 
@@ -39,13 +37,13 @@ Be aware: If you remove entries, make sure to not leave an empty section. That w
 
 Be more aware: If you already have data in Slaanesh, removing an entry that is actively used will lead to an inconsistent database. Either edit entries in Slaanesh manually so that an entry is not actively used before removing it, or export your data as csv, bulk-edit your status/platform entries there, clear the database, and re-import the list from your updated csv. 
 
-### UI options
+## UI options
 
 For now, you can set the row height of tables, whether you'd like filters to show as part of the tables or not, and the number of cards in one of in the playing tab.
 
 More options will be added in the future.
 
-## Import/export
+# Import/export
 
 There is very little error handling around the import, which means the csv format has to be pretty much exactly right for it to work. If you are starting fresh and want to import your current spreadsheet-based list, best add a couple random games with the UI first, export them and use that format to populate your import csv with your own data.
 
@@ -55,19 +53,19 @@ You need the IGDB ID for imports to work. For every game you want to import. In 
 
 The API data update doesn't happen automatically after an import, you have to click it in the settings menu.
 
-## Non-obvious quirks
+# Non-obvious quirks
 
-### Adding a game
+## Adding a game
 
 The add game dialog offers fields for name and IGDB ID. If the IGDB ID is filled, the name is ignored and overwritten with the name pulled by the IGDB API. If the ID is not filled, then the name is used to find an exact match, and the ID is filled from that. No fuzzy search, only exact matches.
 
-### API calls
+## API calls
 
 There is a thread running in the background, checking for game IDs that need API metadata. In order to not overwhelm the API, it only calls in chunks and only every few seconds, which is why updating a large number of games can take a while.
 
 Searching a game by name will fire off an API call for this one game to get its ID. In theory, if a background API update happens to be active at the same time (e.g. when having pressed the update API utility function shortly beforehand), a collision and an API refusal due to too frequent requests is possible. Chances of this happening should be extremely low, though. If in doubt, don't add a game by name while any other API updates are still running in the background. But even if such a collision happens, it won't break anything, if some games don't update properly the API update can simply be re-started or they can be updated manually from within the game editor.
 
-### Game editor
+## Game editor
 
 You can close all other dialogs by simply clicking besides them or pressing esc. Not so with the game editor. The background on this is that the game editor is called by clicking an entry in a table, and the table is refreshable. Which means the object that calls the editor is destroyed when refreshing the ui, meaning refreshing the ui closes the editor. I haven't found an easy fix for that, and obviously I want the editor to stay open while making edits to the game. But I also want it to update with these edits while making them. The “solution” is to just update the game editor, not the whole ui. But for the tables to show the correct entries after the editor closes, they have to be updated. Which happens when clicking the close button. Which also means that I had to disable all other ways of closing the game editor, so that the tables really get updated.
 
