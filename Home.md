@@ -39,9 +39,12 @@ Be more aware: If you already have data in Slaanesh, removing an entry that is a
 
 ## UI options
 
-For now, you can set the row height of tables, whether you'd like filters to show as part of the tables or not, and the number of cards in one of in the playing tab.
+Many aspects of the UI are configurable. Names should be largely self-explanatory. Widths and height change the respective sizes, color coding makes it easier to distinguish between completed and discarded games. Changing the dark mode setting requires a restart to take effect.
 
-More options will be added in the future.
+For the tab display, three types are currently implemented, each with its own advantages and disadvantages:
+* cards: Big images, great for tabs with few entries (e.g. playing), but extremely slow if used with large lists
+* table: Table view, pagination makes it fast even with very large lists, supports dark mode - sadly it's slow without pagination, so continuous scrolling isn't really an option and filter options are limited
+* aggrid: Table view, efficient with continuous scrolling even for large lists, and allows for complex filters - but no dark mode (yet) as it doesn't come with one out of the box and I haven't gotten around to playing with css styles specifically for it (yet)
 
 # Import/export
 
