@@ -39,7 +39,7 @@ Be more aware: If you already have data in Slaanesh, removing an entry that is a
 
 ## UI options
 
-Many aspects of the UI are configurable. Names should be largely self-explanatory. Widths and height change the respective sizes, color coding makes it easier to distinguish between completed and discarded games. Changing the dark mode setting requires a restart to take effect.
+Many aspects of the UI are configurable. Names should be largely self-explanatory. Widths and height change the respective sizes, color coding makes it easier to distinguish between completed and discarded games.
 
 For the tab display, three types are currently implemented, each with its own advantages and disadvantages:
 * cards: Big images, great for tabs with few entries (e.g. playing), but extremely slow if used with large lists
