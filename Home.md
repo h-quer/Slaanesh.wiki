@@ -1,6 +1,12 @@
 # General usage
 
-Should be mostly self-explanatory. Start by adding games, with or without playthroughs. Click games in the respective tables to open the game editor with additional information on the game, as well as the option to add/edit/remove 
+Should be mostly self-explanatory. Start by adding games, with or without playthroughs. Click games in the respective tables to open the game editor with additional information on the game, as well as the option to add/edit/remove
+
+# Custom icon/name
+
+The icon is stored in the assets folder, if you want to use a custom one simply add a volume `- your_assets_dir:/files/assets` using your docker compose file and put your custom icon as `Slaanesh.png` in there. It will automatically be used both as favicon and header logo.
+
+A config file option to also set a custom name will be added soon.
 
 # The config file
 
