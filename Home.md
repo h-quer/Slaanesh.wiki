@@ -22,15 +22,15 @@ In order to not hammer the API, a lock-out after an API update is set. Within th
 
 You can set custom platforms and status categories. The first entry in a section is used as default value when approriate (e.g. pre-filling selection boxes etc.).
 
-The default platform list is very small, but you can simply add any platforms you want to distinguish in this section.
+The default platform list is very small, but you can add any platforms you want to distinguish in this section.
 
-The respective game status sections work the same way, althoug the defaults should be reasonably comprehensive here. You can add additional categories or simply rename the default ones if you prefer. Since categories are fully customisable, you can set them up any way you want. The defaults assume:
+The respective game status sections work the same way, althoug the defaults should be reasonably comprehensive here. You can add additional categories or rename the default ones if you prefer. Since categories are fully customisable, you can set them up any way you want. The defaults assume:
 
 *   Playing
     *   playing - currently playing
     *   on hold - started playing, but paused until further notice, still plan to complete eventually
 *   Played
-    *   completed - finished a playthrough, seen the credit
+    *   completed - finished a playthrough, seen the credits
     *   discarded - didn't like, stopped playing, don't plan to pick it up again
     *   mastered - more than just seen the credits, e.g. competitively played the multiplayer parts, did 100% of all achievements etc.
 *   Backlog
