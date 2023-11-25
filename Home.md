@@ -66,10 +66,6 @@ The API data update doesn't happen automatically after an import, you have to cl
 
 # Non-obvious quirks
 
-## Adding a game
-
-The add game dialog offers fields for name and IGDB ID. If the IGDB ID is filled, the name is ignored and overwritten with the name pulled by the IGDB API. If the ID is not filled, then the name is used to find an exact match, and the ID is filled from that. No fuzzy search, only exact matches.
-
 ## API calls
 
 There is a thread running in the background, checking for game IDs that need API metadata. In order to not overwhelm the API, it only calls in chunks and only every few seconds, which is why updating a large number of games can take a while.
