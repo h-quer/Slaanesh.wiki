@@ -39,6 +39,8 @@ The respective game status sections work the same way, althoug the defaults shou
 *   Wishlist
     *   wishlist - not owned, but plan on playing once I get my hands on it (might not even be released yet - release status is determined automatically based on IGDB API data)
 
+You can have the same status in two groups, e.g. add a "re-play" status into both played and backlog, resulting in the game showing up in your played table as well as in your backlog since you want to play it again. Or add "playing again" into playing and played, for it to show up both in your active playing tab as well as your played list, for games you are currently re-playing. Arbitrary combinations are possible.
+
 Be aware: If you remove entries, make sure to not leave an empty section. That will lead to empty tables. Delete the full section in order to use the Slaanesh defaults (or simply leave the default config file as-is).
 
 Be more aware: If you already have data in Slaanesh, removing an entry that is actively used will lead to an inconsistent database. Either edit entries in Slaanesh manually so that an entry is not actively used before removing it, or export your data as csv, bulk-edit your status/platform entries there, clear the database, and re-import the list from your updated csv. 
