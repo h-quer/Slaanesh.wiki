@@ -47,12 +47,7 @@ Be more aware: If you already have data in Slaanesh, removing an entry that is a
 
 ## UI options
 
-Many aspects of the UI are configurable. Names should be largely self-explanatory. Widths and height change the respective sizes, color coding makes it easier to distinguish between completed and discarded games.
-
-For the tab display, three types are currently implemented, each with its own advantages and disadvantages:
-* cards: Big images, great for tabs with few entries (e.g. playing), but extremely slow if used with large lists
-* table: Table view, efficient with continuous scrolling even for large lists, and allows for complex filters - dark mode works when set, but it doesn't recognise the system default properly yet in case dark mode isn't explicitly enabled/disabled
-* alt_table: Table view, pagination makes it fast even with very large lists, fully supports dark mode - sadly it's slow without pagination, so continuous scrolling isn't really an option and filter options are limited
+Many aspects of the UI are configurable. Names should be largely self-explanatory. Widths and height change the respective sizes, color coding makes it easier to distinguish between completed and discarded games. For the tab display, you can chose between cards and table layouts.
 
 # Import/export
 
